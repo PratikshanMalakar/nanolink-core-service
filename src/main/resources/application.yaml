@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: nanolink-core-service
+
+
+logging:
+  level:
+    root: INFO
